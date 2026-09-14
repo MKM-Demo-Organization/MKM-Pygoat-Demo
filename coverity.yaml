@@ -1,0 +1,10 @@
+
+analyze:
+  checkers:
+    cra: false
+
+commit:
+  connect:
+    stream: python-demo-pygoat
+    url: https://bd-27140:2691
+    on-new-cert: trust

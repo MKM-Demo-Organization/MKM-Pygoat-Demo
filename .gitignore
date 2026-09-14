@@ -15,3 +15,7 @@ bin
 # vscode
 .vscode/
 
+===== Excluded Black Duck Locations =====
+idir/
+.codesight
+
